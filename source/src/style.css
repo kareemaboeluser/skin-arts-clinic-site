@@ -40,7 +40,7 @@
 .k-h1 span{display:block}
 .k-h1 em{font-style:normal;color:var(--rose)}
 .k-h1-b{color:rgba(251,247,243,.5)}
-.k-hero-foot{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(18px,4vw,56px);align-items:end;margin-top:clamp(24px,4vw,48px)}
+.k-hero-foot{display:grid;grid-template-columns:1fr;gap:clamp(16px,2.6vw,26px);max-width:46ch;margin-top:clamp(24px,4vw,48px);margin-inline-end:auto}
 .k-hero-sub{max-width:40ch;font-size:15px;line-height:1.95;color:rgba(251,247,243,.78)}
 .k-hero-sub b{color:var(--cream);font-weight:600}
 .k-cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}
