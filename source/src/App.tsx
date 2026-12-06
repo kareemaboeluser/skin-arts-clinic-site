@@ -49,6 +49,7 @@ export function App() {
 
       <section className="k-hero">
         <div className="k-hero-in">
+          <div className="k-hero-main">
           <p className="k-kick">عيادة سكين أرتس للتجميل والجلدية</p>
           <h1 className="k-h1">
             <span>أفضل مركز تجميل</span>
@@ -65,6 +66,12 @@ export function App() {
               <a className="k-btn k-btn-line" href="tel:035459363" dir="ltr">03 545 9363</a>
             </div>
           </div>
+          </div>
+          <ul className="k-hero-side">
+            {FACTS.map((f) => (
+              <li key={f}>{f}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
