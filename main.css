@@ -6,3 +6,6 @@
 .k-h1{letter-spacing:normal!important}
 .k-h1-b{letter-spacing:normal!important}
 .k-band-l{letter-spacing:normal!important}
+
+/* arabic tracking: elements measured live with non-zero tracking */
+li,.k-li{letter-spacing:normal!important}
